@@ -4,12 +4,15 @@
 
 Estou em processo de transição de carreira para a área de Tecnologia, buscando unir minha experiência profissional em análise de processos, organização de informações e resolução de problemas à minha formação em ADS.
 
-## 💻 Atualmente estudando
+## 💻 Tecnologias e conhecimentos
 
 * 🐍 Python
 * 🗄️ SQL
 * 📊 Análise de Dados
 * 💾 Banco de Dados
+* 🌐 HTML5
+* 🎨 CSS3
+* ⚡ JavaScript
 * 🔧 Git e GitHub
 
 ## 🎓 Formação
@@ -25,9 +28,6 @@ Estou em processo de transição de carreira para a área de Tecnologia, buscand
 
 ## 🚀 Projetos
 
-Em construção. Em breve, projetos práticos envolvendo Python, SQL e análise de dados.
+Projetos acadêmicos e práticos desenvolvidos ao longo da minha formação em Tecnologia, com foco em desenvolvimento web e aplicação dos conhecimentos adquiridos em programação.
 
-## 🎯 Objetivo
-
-Desenvolver minha carreira na área de Tecnologia, com foco em Python, SQL e análise de dados, aplicando minha experiência profissional e meu raciocínio analítico na resolução de problemas.
-
+🔗 [Confira meus repositórios](https://github.com/dosite-moleiro)
